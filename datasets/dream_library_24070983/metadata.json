@@ -1,0 +1,37 @@
+{
+  "source_question_url": "https://www.zhihu.com/question/24070983",
+  "seed_answer_url": "https://www.zhihu.com/question/24070983/answer/3233016795",
+  "generated_at": "2026-04-26T04:16:48.267933+00:00",
+  "raw_answers": 10000,
+  "accepted_dreams": 8737,
+  "rejected_answers": 1263,
+  "tag_counts": {
+    "城市空间": 5216,
+    "死亡惊醒": 4791,
+    "水火自然": 3608,
+    "追逐逃亡": 3313,
+    "预知现实": 3206,
+    "神佛玄学": 2337,
+    "考试校园": 1944,
+    "动物异形": 1865,
+    "亲人故人": 1755,
+    "爱情关系": 1622,
+    "飞行坠落": 1552,
+    "鬼怪灵异": 1493,
+    "未分类梦境": 645,
+    "战争灾难": 467,
+    "清醒梦梦中梦": 393,
+    "前世轮回": 350
+  },
+  "reject_counts": {
+    "too_short": 776,
+    "promo": 286,
+    "not_dream_like": 201
+  },
+  "files": {
+    "raw_jsonl": "data\\raw\\zhihu_24070983_answers.jsonl",
+    "dreams_jsonl": "dream_library\\dreams.jsonl",
+    "dreams_markdown": "dream_library\\dreams.md",
+    "tag_directory": "dream_library\\by_tag"
+  }
+}
